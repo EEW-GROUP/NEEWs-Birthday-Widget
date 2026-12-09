@@ -29,10 +29,10 @@ export const BirthdayWidget = ({ apikey, contentLanguage }: BirthdayWidgetProps)
     console.log("apikey undefined")
     return (<div></div>)
   } else {
-    console.log(`apikey is ${apikey}`)
+    // console.log(`apikey is ${apikey}`)
     const response = fetchDataSync(apikey as string)
     const resultFetch = response.data;
-    console.log(resultFetch)
+    // console.log(resultFetch)
 
     let finalArray = []
 
@@ -106,13 +106,13 @@ export const BirthdayWidget = ({ apikey, contentLanguage }: BirthdayWidgetProps)
     let return_html: ReactElement[] = [];
     targetBirthdays.forEach((birthday) => {
 
-      console.log(birthday);
+      //console.log(birthday);
 
       const newElement: ReactElement = (
         <div>       
           <ul>
             <li>
-              <span>{`${birthday.firstName} ${birthday.lastName} ${birthday.day}.${birthday.month}` } </span>
+              <span>{`${birthday.firstName} ${birthday.lastName} ${birthday.day}.${birthday.month}.` } </span>
             </li>
           </ul>
         </div>
